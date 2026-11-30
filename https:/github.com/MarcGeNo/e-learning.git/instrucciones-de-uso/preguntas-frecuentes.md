@@ -462,17 +462,17 @@ El costo de las instalaciones y actividades deportivas y recreativas no se puede
 
 <summary><strong>7 BENEFICIOS EN ESPECIE: ALIMENTACIÓN</strong></summary>
 
-#### 7.1  Si la empresa ofrece comida pero no todos los trabajadores tienen acceso a este beneficio, ¿puede considerarse igualmente un beneficio por salario digno?&#x20;
+##### 7.1  Si la empresa ofrece comida pero no todos los trabajadores tienen acceso a este beneficio, ¿puede considerarse igualmente un beneficio por salario digno?&#x20;
 
 ¿Tienen que pagar los trabajadores por la comida? Si es así, no debería incluirse.
 
 Si la comida es gratuita, entonces el beneficio puede aplicarse a todos los trabajadores que tengan acceso a ella de forma regular. Si algunos trabajadores tienen acceso y otros no, deben separarse en diferentes categorías laborales. Solo las comidas completas serán elegibles. El valor introducido en la herramienta por trabajador debe ser el coste para el empleador, si este coste se considera aceptable para los trabajadores y la mayoría de los trabajadores aprovechan el beneficio. Si el trabajador paga parte de la comida, el monto pagado por el empleado debe deducirse del coste para el empleador.
 
-#### 7.2 ¿Se puede incluir en los beneficios en especie el coste de la comida proporcionada a los miembros de los comités de trabajadores u otros que reciben comida durante las reuniones a cargo de la empresa?
+##### 7.2 ¿Se puede incluir en los beneficios en especie el coste de la comida proporcionada a los miembros de los comités de trabajadores u otros que reciben comida durante las reuniones a cargo de la empresa?
 
 Sí, si estas comidas se proporcionan regularmente, por ejemplo, una vez al mes, y los participantes las esperan y aprecian. El coste solo puede incluirse para las personas que han participado en dichas reuniones. Sin embargo, la instalación debe mantener registros de la participación y los gastos incurridos y garantizar la asignación adecuada solo a los participantes de cada sesión, y el coste de mantener dichos registros puede ser mayor que el beneficio de incluir tales cantidades en los cálculos.
 
-#### 7.3  ¿Se pueden incluir las donaciones periódicas a los trabajadores de alimentos producidos en la finca (por ejemplo, plátanos) en la matriz salarial?
+##### 7.3  ¿Se pueden incluir las donaciones periódicas a los trabajadores de alimentos producidos en la finca (por ejemplo, plátanos) en la matriz salarial?
 
 El coste para el empleador de las donaciones de alimentos producidos en la finca puede incluirse como beneficio en especie siempre que:&#x20;
 
@@ -480,11 +480,19 @@ El coste para el empleador de las donaciones de alimentos producidos en la finca
 * &#x20;las donaciones y su valor monetario se acuerden en un convenio o pacto colectivo y
 * &#x20;las donaciones sean apreciadas y valoradas por los trabajadores.
 
-#### 7.4 Los pagos que la empresa hace para que en el casino/cafetería la comida sea más barata (por ejemplo, donar espacio en las instalaciones, pago de servicios como luz y agua, no cobro de alquiler, etc) ¿se pueden incluir como beneficio en especie? De ser así, ¿cómo?&#x20;
+##### 7.4 Los pagos que la empresa hace para que en el casino/cafetería la comida sea más barata (por ejemplo, donar espacio en las instalaciones, pago de servicios como luz y agua, no cobro de alquiler, etc) ¿se pueden incluir como beneficio en especie? De ser así, ¿cómo?&#x20;
 
 Si los trabajadores pagan por la comida no debería incluirse.&#x20;
 
 Si las comidas se consideran subvencionadas debido a estas contribuciones del empleador, el monto subvencionado (cuánto más le costaría al empleado comer en la cafetería si la empresa no realizara dichas contribuciones) debe ser conocido y aceptado por los empleados como beneficio en especie.
+
+##### 7.5 La instalación asume los impuestos asociados a los vales de comida de los trabajadores, garantizando que estos reciban el valor íntegro de dichos vales sin que su salario neto se vea reducido a causa de tales impuestos. Aunque los trabajadores no perciben un pago adicional en efectivo, conservan el importe que, de otro modo, se habría deducido de su salario. ¿Puede considerarse esta cobertura fiscal como un beneficio adicional a efectos de la evaluación del salario vital?
+
+No, esta cobertura fiscal no puede considerarse un beneficio adicional.
+
+Esto se debe a que, en el cálculo del salario digno bruto, se tienen en cuenta los impuestos sumando las deducciones legales obligatorias (seguridad social, pensiones, seguro de invalidez, fondos de previsión, seguro de desempleo, seguro médico público, cuotas sindicales) al salario digno neto estimado. Sin embargo, el cálculo de dichas deducciones legales no incluye los impuestos aplicables a los beneficios voluntarios en especie, como los vales de comida. Dado que los impuestos correspondientes a los vales de comida no se incluyen en el cálculo del salario digno bruto estimado, tampoco pueden sumarse al cálculo de la remuneración comparable.
+
+En caso de que el empleador no asumiera el pago de los impuestos correspondientes, dicho importe debería deducirse del valor del beneficio en especie, considerándose como una contribución realizada por el propio trabajador.
 
 </details>
 
