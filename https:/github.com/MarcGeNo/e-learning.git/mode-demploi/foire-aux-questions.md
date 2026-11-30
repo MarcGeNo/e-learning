@@ -467,13 +467,13 @@ Le coût des installations et journées sportives et récréatives ne peut être
 
 <summary><strong>7 AVANTAGES EN NATURE: ALIMENTATION</strong></summary>
 
-#### 7.1  Si l'entreprise propose de la nourriture mais que tous les travailleurs n'ont pas accès à cet avantage, peut-il tout de même être considéré comme un bénéfice à salaire vital ?&#x20;
+##### 7.1  Si l´'etablissemen propose de la nourriture mais que tous les travailleurs n'ont pas accès à cet avantage, peut-il tout de même être considéré comme un bénéfice à salaire vital ?&#x20;
 
 Les travailleurs doivent-ils payer pour la nourriture ? Si oui, il ne peut pas être inclus.
 
 Si le repas est gratuit, alors l'avantage peut s'appliquer à tous les travailleurs qui y ont accès régulièrement. Si certains travailleurs y ont accès et d'autres non, ils doivent être séparés en différentes catégories professionnelles. Seuls les repas complets sont éligibles. La valeur saisie dans l'outil par travailleur doit correspondre au coût pour l'employeur, si ce coût est considéré comme acceptable pour les travailleurs et que la plupart d'entre eux profitent de l'avantage. Si le travailleur paie une partie de la nourriture, cette partie doit être déduite du coût pour l'employeur.
 
-#### 7.2 Le coût de la nourriture fourni aux membres des comités des travailleurs ou à d'autres personnes nourries lors des réunions aux frais de l'entreprise peut-il être inclus dans les avantages en nature ?
+##### 7.2 Le coût de la nourriture fourni aux membres des comités des travailleurs ou à d'autres personnes nourries lors des réunions aux frais de l'établissement peut-il être inclus dans les avantages en nature ?
 
 Si cette nourriture est fournie régulièrement, par exemple une fois par mois, et est attendue et appréciée par les participants, ce coût ne peut être inclus que pour les personnes ayant participé à ces réunions. Cependant, l'établissement doit tenir des registres de la participation et des dépenses engagées et garantir une allocation appropriée uniquement aux participants de chaque session, et le coût de la tenue de ces registres peut être supérieur à l'avantage d'inclure ces montants dans les calculs.
 
@@ -485,11 +485,19 @@ Le coût pour l'employeur des dons alimentaires produits à la ferme peut être 
 * les dons et leur valeur monétaire sont convenus dans une convention collective et
 * sont appréciés et valorisés par les travailleurs.
 
-#### 7.4 Les contributions de l'entreprise visant à réduire les coûts alimentaires à la cafétéria (par exemple, mise à disposition d'espace, prise en charge des charges telles que l'électricité et l'eau, exonération de loyer, etc.) peuvent-elles être considérées comme un avantage en nature ? Si oui, comment ?
+##### 7.4 Les contributions de l'établissement visant à réduire les coûts alimentaires à la cafétéria (par exemple, mise à disposition d'espace, prise en charge des charges telles que l'électricité et l'eau, exonération de loyer, etc.) peuvent-elles être considérées comme un avantage en nature ? Si oui, comment ?
 
 Si les employés paient leurs repas, ces coûts ne doivent pas être inclus.
 
 Si les repas sont considérés comme subventionnés grâce à ces contributions de l'employeur, le montant de la subvention (soit le surcoût pour l'employé si l'entreprise ne contribuait pas) doit être porté à la connaissance des employés et accepté comme un avantage en nature.
+
+##### 7.5 L’établissement prend en charge les taxes liées aux titres-restaurant fournis aux employés, garantissant ainsi que ces derniers perçoivent la valeur intégrale des titres, sans aucune réduction de leur salaire net du fait de ces taxes. Bien que les employés ne reçoivent pas de versement en espèces supplémentaire, ils conservent le montant qui, autrement, aurait été déduit de leur salaire. Cette prise en charge fiscale peut-elle être considérée comme un avantage supplémentaire dans le cadre de l’évaluation du salaire vital ?
+
+Non, cette prise en charge fiscale ne peut pas être considérée comme un avantage supplémentaire.
+
+Cela s’explique par le fait que le calcul du salaire vital brut intègre les taxes en ajoutant les prélèvements obligatoires sur le salaire (cotisations de sécurité sociale, retraites, assurance invalidité, fonds de prévoyance, assurance chômage, assurance maladie publique, cotisations syndicales) au salaire vital net estimé. Or, le calcul de ces prélèvements obligatoires n’inclut pas les taxes dues sur les avantages en nature facultatifs, tels que les titres-restaurant. Étant donné que les taxes afférentes aux titres-restaurant ne sont pas prises en compte dans l’estimation du salaire vital brut, elles ne peuvent pas non plus être intégrées dans le calcul de la rémunération comparable.
+
+Si les taxes dues n’étaient pas prises en charge par l’employeur, le montant imposé devrait être déduit de la valeur de l’avantage en nature, au titre de contribution versée par l’employé.
 
 </details>
 
