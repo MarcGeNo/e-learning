@@ -475,6 +475,14 @@ If employees pay for their meals, these costs should not be included as in-kind 
 
 If the meals are considered subsidized due to these contributions from the employer, the subsidized amount (how much more it would cost the employee to eat in the cafeteria if the company did not make these contributions) must be known and accepted by the employees as in-kind benefit.
 
+**7.5 The facility  bears the taxes associated with employers’ meal vouchers, ensuring that employees receive the full value of the vouchers without any reduction in their net salary due to these taxes. Although employees do not receive an additional cash payment, they retain the amount that would otherwise be deducted from their salary. Can this tax coverage be considered an additional benefit for the living wage assessment?**
+
+No, the tax coverage cannot be considered as an additional benefit.
+
+This is due to the fact that the calculation of gross living wages takes taxes into account by adding estatutari deductions from pay (Social security/social insurance, Pension, Disability insurance, Provident fund, Unemployment insurance, Government medical insurance, Union dues) to the estimated net living wage. However, the calculation of the statutory deductions from pay does not include the taxes payable for voluntary in-kind benefits, such as meal vouchers. Since the taxes for the meal vouchers are not added to the calculation of the gross living wage estimate, they cannot be added to the calculation of the comparable remuneration.&#x20;
+
+In the event that the taxes payable were not paid by the employer, the taxed amount should be deducted from the value of the in-kind benefit, as contribution paid by the employee.
+
 </details>
 
 <details>
